@@ -1,0 +1,6 @@
+## Interface: 11800
+## Title: CritSound
+## Notes: Plays custom sound on critical hits
+## Version: 1.2
+## Author: Moorlickoz
+CritSound.lua
